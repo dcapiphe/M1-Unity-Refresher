@@ -4,11 +4,11 @@ using UnityEngine.UI;
 
 public class SpacePod : MonoBehaviour
 {
-    public float startSpeed = 4f;    // m/s
-    public float mass = 2f;          // kg
-    public float brakeForce = -4f;   // N
-    public float bayStart = 8f;      // m
-    public float bayEnd = 10f;       // m
+    public float startSpeed = 4f;   
+    public float mass = 2f;          
+    public float brakeForce = -4f;   
+    public float bayStart = 8f;      
+    public float bayEnd = 10f;      
     public Text infoText;
     public Text resultText;
 
@@ -55,11 +55,11 @@ public class SpacePod : MonoBehaviour
 
         if (braking)
         {
-            float a = brakeForce / mass;                          // a = F / m
-            velocity = Mathf.Max(0f, u + a * Time.deltaTime);     // v = u + a * dt
+            float a = brakeForce / mass;                         
+            velocity = Mathf.Max(0f, u + a * Time.deltaTime);    
         }
 
-        x += (u + velocity) / 2f * Time.deltaTime;                // average velocity * dt
+        x += (u + velocity) / 2f * Time.deltaTime;               
         transform.position = new Vector3(x, 0f, 0f);
     }
 
